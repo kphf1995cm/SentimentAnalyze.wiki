@@ -1,7 +1,10 @@
 # 环境配置 
-## 编译器：Python2.7.12 
-## IDE：Pycharm2017.1.5 
-## 相关库：nltk、sklearn、numpy、xlwt、wlrd、matplotlib
+## 编译器
+Python2.7.12 
+## IDE
+Pycharm2017.1.5 
+## 相关库
+nltk、sklearn、numpy、xlwt、wlrd、matplotlib
 
 # 基于词典情感分析 
 ## 文本预处理（textProcessing）
