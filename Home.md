@@ -1,4 +1,3 @@
-Welcome to the SentimentAnalyze wiki!
 
 SentimentAnalyze is a sentiment analyze system wrote in python designed for live barrage data.
 
